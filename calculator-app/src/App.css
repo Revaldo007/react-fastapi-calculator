@@ -1,0 +1,52 @@
+body {
+  background: #1e1e1e;
+  font-family: Arial;
+}
+
+.calculator {
+  width: 320px;
+  margin: 80px auto;
+  background: #2c2c2c;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.display {
+  background: black;
+  color: #00ffcc;
+  font-size: 2.5rem;
+  padding: 15px;
+  text-align: right;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow-x: auto;
+}
+
+.row {
+  display: flex;
+}
+
+button {
+  flex: 1;
+  margin: 5px;
+  padding: 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #666;
+}
+
+.operator {
+  background: orange;
+}
+
+.equal {
+  background: #00c853;
+}
